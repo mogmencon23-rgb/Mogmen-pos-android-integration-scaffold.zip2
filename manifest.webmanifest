@@ -1,0 +1,10 @@
+{
+  "name": "MOGMEN POS – ሞግሜን ዋን",
+  "short_name": "MOGMEN POS",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f2f5fa",
+  "theme_color": "#102b4e",
+  "description": "Offline-first point of sale and inventory for Mogmen Construction Materials & Equipment Shop",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
